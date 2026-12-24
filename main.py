@@ -1,11 +1,11 @@
 """The funniest one-line excuse for being late.
 
-Gate self-checks: single line, at most 160 characters, a specific
-culprit first and the witness detail as the closing turn.
+Gate self-checks: single line, at most 160 characters, a pigeon
+inspecting the sandwich, traffic respecting its authority.
 """
 from pathlib import Path
 
-# R3 champion: pigeon as inspector, traffic respects its authority.
+# R3 champion, final: pigeon as inspector, traffic respects its authority.
 LINE = (
     "A pigeon inspected my sandwich at the crossing and traffic "
     "respected its authority."
